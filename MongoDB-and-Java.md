@@ -1,0 +1,1 @@
+Following the MongoDB tutorial mentioned in the [MongoDB Intro wiki page](https://github.com/abarzan/Pepper/wiki/MongoDB-Intro), there is a chapter which deals with setting up MongoDB togethre with Java - [MongoDB - Java](https://www.tutorialspoint.com/mongodb/mongodb_java.htm).
